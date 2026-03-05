@@ -1,0 +1,8 @@
+com/hackathon/fraudservice/config/KafkaConfig.class
+com/hackathon/fraudservice/consumer/FraudConsumer.class
+com/hackathon/fraudservice/FraudServiceApplication.class
+com/hackathon/fraudservice/service/FraudService.class
+com/hackathon/fraudservice/config/KafkaTopicConfig.class
+com/hackathon/fraudservice/producer/FraudProducer.class
+com/hackathon/fraudservice/event/FraudEvent.class
+com/hackathon/fraudservice/event/OrderEvent.class

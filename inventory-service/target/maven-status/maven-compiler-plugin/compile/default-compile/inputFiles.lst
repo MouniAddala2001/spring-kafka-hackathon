@@ -1,0 +1,8 @@
+/home/vaibhavi-v/Documents/hackathon/spring-kafka-hackathon/inventory-service/src/main/java/com/hackathon/inventoryservice/InventoryServiceApplication.java
+/home/vaibhavi-v/Documents/hackathon/spring-kafka-hackathon/inventory-service/src/main/java/com/hackathon/inventoryservice/config/KafkaConfig.java
+/home/vaibhavi-v/Documents/hackathon/spring-kafka-hackathon/inventory-service/src/main/java/com/hackathon/inventoryservice/config/KafkaTopicConfig.java
+/home/vaibhavi-v/Documents/hackathon/spring-kafka-hackathon/inventory-service/src/main/java/com/hackathon/inventoryservice/consumer/InventoryConsumer.java
+/home/vaibhavi-v/Documents/hackathon/spring-kafka-hackathon/inventory-service/src/main/java/com/hackathon/inventoryservice/event/InventoryEvent.java
+/home/vaibhavi-v/Documents/hackathon/spring-kafka-hackathon/inventory-service/src/main/java/com/hackathon/inventoryservice/event/OrderEvent.java
+/home/vaibhavi-v/Documents/hackathon/spring-kafka-hackathon/inventory-service/src/main/java/com/hackathon/inventoryservice/producer/InventoryProducer.java
+/home/vaibhavi-v/Documents/hackathon/spring-kafka-hackathon/inventory-service/src/main/java/com/hackathon/inventoryservice/service/InventoryService.java

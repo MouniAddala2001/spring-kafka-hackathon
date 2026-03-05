@@ -1,0 +1,13 @@
+com/hackathon/orderservice/consumer/OrderConsumer.class
+com/hackathon/orderservice/producer/OrderProducer.class
+com/hackathon/orderservice/event/InventoryEvent.class
+com/hackathon/orderservice/service/OrderService.class
+com/hackathon/orderservice/event/FraudEvent.class
+com/hackathon/orderservice/OrderServiceApplication.class
+com/hackathon/orderservice/model/OrderStatus.class
+com/hackathon/orderservice/config/KafkaTopicConfig.class
+com/hackathon/orderservice/dto/OrderRequest.class
+com/hackathon/orderservice/event/OrderEvent.class
+com/hackathon/orderservice/config/KafkaConfig.class
+com/hackathon/orderservice/controller/OrderController.class
+com/hackathon/orderservice/model/Order.class

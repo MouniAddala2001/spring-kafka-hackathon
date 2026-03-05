@@ -1,0 +1,8 @@
+com/hackathon/inventoryservice/event/InventoryEvent.class
+com/hackathon/inventoryservice/producer/InventoryProducer.class
+com/hackathon/inventoryservice/service/InventoryService.class
+com/hackathon/inventoryservice/consumer/InventoryConsumer.class
+com/hackathon/inventoryservice/config/KafkaTopicConfig.class
+com/hackathon/inventoryservice/config/KafkaConfig.class
+com/hackathon/inventoryservice/InventoryServiceApplication.class
+com/hackathon/inventoryservice/event/OrderEvent.class
